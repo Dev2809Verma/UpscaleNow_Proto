@@ -1,0 +1,6 @@
+{
+  "name": "upscaleNOW",
+  "description": "High-precision image upscaling and before/after comparison studio with 2x and 4x presets and multi-format export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
